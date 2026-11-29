@@ -1,54 +1,7 @@
 {
   "ok": true,
-  "ts": 1795971210746,
+  "ts": 1795986118322,
   "activities": [
-    {
-      "name": "星光对决·卡普",
-      "start": "2026-11-23",
-      "end": 1795982400,
-      "pets": [],
-      "props": [
-        {
-          "name": "圣龙代币",
-          "id": "6aeb2e8cdaf8f9c59cbe0467",
-          "img": "https://rocomap.cn/public/announcement-20261104/a8a95935399639d3132f2ff4e58d4b1af2762a8396a7c36a3cd7595bd2a3bee2.png"
-        },
-        {
-          "name": "灵魂环印",
-          "id": "69d7caf83f01ffadfbd971be",
-          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/100909_1775749878040_0.png?expire_at=1775750480&er_sign=317c7a598fae3c9c9c83709320893de3"
-        }
-      ]
-    },
-    {
-      "name": "伊雷龙大量出没",
-      "start": "2026-11-27",
-      "end": 1795982400,
-      "pets": [
-        {
-          "name": "伊雷龙",
-          "id": "66f7c0faa2df66f0080adc6d",
-          "img": "https://rocomap.cn/petIcon/66f7c0faa2df66f0080adc6d_1784171191303.png"
-        },
-        {
-          "name": "伊兰亚龙",
-          "id": "66f7c0faa2df66f0080adc6e",
-          "img": "https://rocomap.cn/petIcon/66f7c0faa2df66f0080adc6e_1784171190185.png"
-        }
-      ],
-      "props": [
-        {
-          "name": "圣龙代币",
-          "id": "6aeb2e8cdaf8f9c59cbe0467",
-          "img": "https://rocomap.cn/public/announcement-20261104/a8a95935399639d3132f2ff4e58d4b1af2762a8396a7c36a3cd7595bd2a3bee2.png"
-        },
-        {
-          "name": "伊雷龙炫彩蛋",
-          "id": "",
-          "img": ""
-        }
-      ]
-    },
     {
       "name": "领地试炼·琉璃君主",
       "start": "2026-11-13",
@@ -263,6 +216,35 @@
         },
         {
           "name": "称号前缀「铃兰的」",
+          "id": "",
+          "img": ""
+        }
+      ]
+    },
+    {
+      "name": "吸泥鸥大量出没",
+      "start": "2026-12-11",
+      "end": 1797192000,
+      "pets": [
+        {
+          "name": "吸泥鸥",
+          "id": "67e0b9b8037a4b0afffb0fb4",
+          "img": "https://rocomap.cn/petIcon/67e0b9b8037a4b0afffb0fb4_1784171044408.png"
+        },
+        {
+          "name": "泥吼牙",
+          "id": "67eba0c31b5df7e766b04bf5",
+          "img": "https://rocomap.cn/petIcon/67eba0c31b5df7e766b04bf5_1784171043553.png"
+        }
+      ],
+      "props": [
+        {
+          "name": "圣龙代币",
+          "id": "6aeb2e8cdaf8f9c59cbe0467",
+          "img": "https://rocomap.cn/public/announcement-20261104/a8a95935399639d3132f2ff4e58d4b1af2762a8396a7c36a3cd7595bd2a3bee2.png"
+        },
+        {
+          "name": "吸泥鸥炫彩蛋",
           "id": "",
           "img": ""
         }
