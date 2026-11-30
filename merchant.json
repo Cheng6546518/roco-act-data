@@ -1,10 +1,10 @@
 {
  "ok": true,
- "fetchedAt": "2026-11-30T12:36:21.844Z",
+ "fetchedAt": "2026-11-30T21:14:13.273Z",
  "source": "onebiji",
  "round": 4,
  "roundLabel": "08:00-12:00",
- "expire": 1796054400000,
+ "expire": 1796083200000,
  "items": [
   {
    "name": "蓝晶碧玺",
@@ -13,5 +13,5 @@
    "icon": "https://patchwiki.biligame.com/images/rocom/thumb/c/c5/k8wzdzechd88qs9bxuvcnyg0pv4tzl4.png/100px-100681.png"
   }
  ],
- "open": true
+ "open": false
 }
