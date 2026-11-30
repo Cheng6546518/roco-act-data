@@ -1,17 +1,11 @@
 {
  "ok": true,
- "fetchedAt": "2026-11-29T21:01:58.441Z",
+ "fetchedAt": "2026-11-30T01:53:20.962Z",
  "source": "onebiji",
- "round": 4,
+ "round": 1,
  "roundLabel": "08:00-12:00",
- "expire": 1795996800000,
+ "expire": 1796011200000,
  "items": [
-  {
-   "name": "好战球",
-   "price": "3000",
-   "limit": "100",
-   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/7/79/kdfs6bmfy54gk7ak70arjxug91zv1z5.png/100px-Img_lumangqiu.png"
-  },
   {
    "name": "魔力果",
    "price": "6000",
@@ -25,5 +19,5 @@
    "icon": "https://img.71acg.net/whd~hykb/comm/hd_admin_upload_2982_5390e1a946446e64d929ad89a3ad3eed.png"
   }
  ],
- "open": false
+ "open": true
 }
