@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "ts": 1796219275663,
+  "ts": 1796231254597,
   "activities": [
     {
       "name": "领地试炼·琉璃君主",
@@ -218,6 +218,24 @@
           "name": "称号前缀「铃兰的」",
           "id": "",
           "img": ""
+        }
+      ]
+    },
+    {
+      "name": "星光对决·可丽希亚",
+      "start": "2026-12-07",
+      "end": 1797192000,
+      "pets": [],
+      "props": [
+        {
+          "name": "灵魂环印",
+          "id": "69d7caf83f01ffadfbd971be",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/100909_1775749878040_0.png?expire_at=1775750480&er_sign=317c7a598fae3c9c9c83709320893de3"
+        },
+        {
+          "name": "圣龙代币",
+          "id": "6aeb2e8cdaf8f9c59cbe0467",
+          "img": "https://rocomap.cn/public/announcement-20261104/a8a95935399639d3132f2ff4e58d4b1af2762a8396a7c36a3cd7595bd2a3bee2.png"
         }
       ]
     },

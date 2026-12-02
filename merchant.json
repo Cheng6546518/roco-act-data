@@ -1,10 +1,10 @@
 {
  "ok": true,
- "fetchedAt": "2026-12-02T13:47:55.760Z",
+ "fetchedAt": "2026-12-02T17:07:34.694Z",
  "source": "onebiji",
  "round": 4,
  "roundLabel": "08:00-12:00",
- "expire": 1796227200000,
+ "expire": 1796256000000,
  "items": [
   {
    "name": "黑晶琉璃",
@@ -19,5 +19,5 @@
    "icon": "https://patchwiki.biligame.com/images/rocom/thumb/c/c6/5qe6rcdtfxe1gsrvgj3lrn033athx9p.png/100px-100668.png"
   }
  ],
- "open": true
+ "open": false
 }
