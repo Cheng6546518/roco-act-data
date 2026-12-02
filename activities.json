@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "ts": 1796161318940,
+  "ts": 1796219275663,
   "activities": [
     {
       "name": "领地试炼·琉璃君主",
@@ -245,6 +245,44 @@
         },
         {
           "name": "吸泥鸥炫彩蛋",
+          "id": "",
+          "img": ""
+        }
+      ]
+    },
+    {
+      "name": "快洛相伴",
+      "start": "2026-10-16",
+      "end": 1797364800,
+      "pets": [],
+      "props": [
+        {
+          "name": "炫彩精灵蛋",
+          "id": "69d9c9fb6a89879b699d8fe7",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/xuancaidan1_1778577481644_0.png"
+        },
+        {
+          "name": "国王球",
+          "id": "67610ed9d8ac54dc9b68608c",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/mmbiz/sz_mmbiz_png/dhh0GGnuf9u5I6YSdnLf1ibyiaPkWxNfsVlic2Qdff3ooKTFWDA3xbBJXABzjeStbKDCTibC2P5kuCFMchdwogb1Iw/640?wx_fmt=png&amp;from=appmsg"
+        },
+        {
+          "name": "许愿星",
+          "id": "69d77ec9fe25f8c205f26b78",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/100870_1775730808596_0.png"
+        },
+        {
+          "name": "同乘精灵蛋",
+          "id": "",
+          "img": ""
+        },
+        {
+          "name": "新用户限定入学助力礼",
+          "id": "",
+          "img": ""
+        },
+        {
+          "name": "老友限定回归礼",
           "id": "",
           "img": ""
         }
