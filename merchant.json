@@ -1,10 +1,10 @@
 {
  "ok": true,
- "fetchedAt": "2026-12-05T01:27:44.203Z",
+ "fetchedAt": "2026-12-05T07:28:00.911Z",
  "source": "onebiji",
- "round": 1,
+ "round": 2,
  "roundLabel": "08:00-12:00",
- "expire": 1796443200000,
+ "expire": 1796457600000,
  "items": [
   {
    "name": "光合球",
@@ -13,16 +13,22 @@
    "icon": "https://patchwiki.biligame.com/images/rocom/thumb/d/d5/i0k2vx3nsjzsbbpfzfbwf3dlin3ixn0.png/100px-Img_guangheqiu.png"
   },
   {
+   "name": "蓝晶碧玺",
+   "price": "1000",
+   "limit": "100",
+   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/c/c5/k8wzdzechd88qs9bxuvcnyg0pv4tzl4.png/100px-100681.png"
+  },
+  {
    "name": "神奇的蛋",
    "price": "36000",
    "limit": "5",
    "icon": "https://img.71acg.net/whd~hykb/comm/hd_admin_upload_2982_5390e1a946446e64d929ad89a3ad3eed.png"
   },
   {
-   "name": "萌系粉尘",
+   "name": "电系粉尘",
    "price": "500",
    "limit": "100",
-   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/2/26/58llleh28pa33kxom2cub80nnf0y9zd.png/100px-100137.png"
+   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/2/2f/2sux0g15uo8at77bwpoxrg32rv3l4dz.png/100px-100132.png"
   }
  ],
  "open": true
