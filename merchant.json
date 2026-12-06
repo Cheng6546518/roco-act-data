@@ -1,10 +1,10 @@
 {
  "ok": true,
- "fetchedAt": "2026-12-06T07:54:42.712Z",
+ "fetchedAt": "2026-12-06T16:41:20.139Z",
  "source": "onebiji",
- "round": 2,
+ "round": 4,
  "roundLabel": "08:00-12:00",
- "expire": 1796544000000,
+ "expire": 1796601600000,
  "items": [
   {
    "name": "光合球",
@@ -13,11 +13,11 @@
    "icon": "https://patchwiki.biligame.com/images/rocom/thumb/d/d5/i0k2vx3nsjzsbbpfzfbwf3dlin3ixn0.png/100px-Img_guangheqiu.png"
   },
   {
-   "name": "魔力果",
-   "price": "6000",
-   "limit": "20",
-   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/c/c6/5qe6rcdtfxe1gsrvgj3lrn033athx9p.png/100px-100668.png"
+   "name": "神奇的蛋",
+   "price": "36000",
+   "limit": "5",
+   "icon": "https://img.71acg.net/whd~hykb/comm/hd_admin_upload_2982_5390e1a946446e64d929ad89a3ad3eed.png"
   }
  ],
- "open": true
+ "open": false
 }
