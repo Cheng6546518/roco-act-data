@@ -1,54 +1,7 @@
 {
   "ok": true,
-  "ts": 1796576315136,
+  "ts": 1796598003027,
   "activities": [
-    {
-      "name": "星光对决·路易斯",
-      "start": "2026-11-30",
-      "end": 1796587200,
-      "pets": [],
-      "props": [
-        {
-          "name": "灵魂环印",
-          "id": "69d7caf83f01ffadfbd971be",
-          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/100909_1775749878040_0.png?expire_at=1775750480&er_sign=317c7a598fae3c9c9c83709320893de3"
-        },
-        {
-          "name": "圣龙代币",
-          "id": "6aeb2e8cdaf8f9c59cbe0467",
-          "img": "https://rocomap.cn/public/announcement-20261104/a8a95935399639d3132f2ff4e58d4b1af2762a8396a7c36a3cd7595bd2a3bee2.png"
-        }
-      ]
-    },
-    {
-      "name": "花怨鳗大量出没",
-      "start": "2026-12-04",
-      "end": 1796587200,
-      "pets": [
-        {
-          "name": "花怨鳗",
-          "id": "67eb927f38a6188e100701f5",
-          "img": "https://rocomap.cn/petIcon/67eb927f38a6188e100701f5_1784171193125.png"
-        },
-        {
-          "name": "鳗尾兽",
-          "id": "67eb92c965abb5a8089e54ee",
-          "img": "https://rocomap.cn/petIcon/67eb92c965abb5a8089e54ee_1784171192211.png"
-        }
-      ],
-      "props": [
-        {
-          "name": "圣龙代币",
-          "id": "6aeb2e8cdaf8f9c59cbe0467",
-          "img": "https://rocomap.cn/public/announcement-20261104/a8a95935399639d3132f2ff4e58d4b1af2762a8396a7c36a3cd7595bd2a3bee2.png"
-        },
-        {
-          "name": "花怨鳗炫彩蛋",
-          "id": "",
-          "img": ""
-        }
-      ]
-    },
     {
       "name": "洛克筑梦师",
       "start": "2026-11-20",
@@ -326,6 +279,40 @@
           "name": "其乐无穷合影",
           "id": "6b102d65f6821dafe3fc0d44",
           "img": "https://rocomap.cn/public/announcement-1277213378552528951/2a0a50fcb659b3a2ff1f3867ea6971b37a8743c42633842fc38859dd6494cf94.webp"
+        }
+      ]
+    },
+    {
+      "name": "可爱猿大量出没",
+      "start": "2026-12-18",
+      "end": 1797796800,
+      "pets": [
+        {
+          "name": "可爱猿",
+          "id": "66f7c0faa2df66f0080adc07",
+          "img": "https://rocomap.cn/petIcon/66f7c0faa2df66f0080adc07_1784171085955.png"
+        },
+        {
+          "name": "炽热猿",
+          "id": "66f7c0faa2df66f0080adc08",
+          "img": "https://rocomap.cn/petIcon/66f7c0faa2df66f0080adc08_1784171084928.png"
+        },
+        {
+          "name": "火焰猿",
+          "id": "66f7c0faa2df66f0080adc09",
+          "img": "https://rocomap.cn/petIcon/66f7c0faa2df66f0080adc09_1784171083851.png"
+        }
+      ],
+      "props": [
+        {
+          "name": "圣龙代币",
+          "id": "6aeb2e8cdaf8f9c59cbe0467",
+          "img": "https://rocomap.cn/public/announcement-20261104/a8a95935399639d3132f2ff4e58d4b1af2762a8396a7c36a3cd7595bd2a3bee2.png"
+        },
+        {
+          "name": "可爱猿炫彩蛋",
+          "id": "",
+          "img": ""
         }
       ]
     }
