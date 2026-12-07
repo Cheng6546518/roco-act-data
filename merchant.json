@@ -1,10 +1,10 @@
 {
  "ok": true,
- "fetchedAt": "2026-12-07T15:53:55.374Z",
+ "fetchedAt": "2026-12-07T21:43:44.827Z",
  "source": "onebiji",
  "round": 4,
  "roundLabel": "08:00-12:00",
- "expire": 1796659200000,
+ "expire": 1796688000000,
  "items": [
   {
    "name": "神奇的蛋",
@@ -19,5 +19,5 @@
    "icon": "https://patchwiki.biligame.com/images/rocom/thumb/1/1c/lcsenwszmlkz002ai6du9f32tbfpi19.png/100px-100138.png"
   }
  ],
- "open": true
+ "open": false
 }
