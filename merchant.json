@@ -1,22 +1,16 @@
 {
  "ok": true,
- "fetchedAt": "2026-12-07T04:05:31.927Z",
+ "fetchedAt": "2026-12-07T15:53:55.374Z",
  "source": "onebiji",
- "round": 2,
+ "round": 4,
  "roundLabel": "08:00-12:00",
- "expire": 1796630400000,
+ "expire": 1796659200000,
  "items": [
   {
-   "name": "炫彩蛋",
-   "price": "160w",
-   "limit": "1",
-   "icon": "https://img.71acg.net/whd~hykb/comm/hd_admin_upload_2982_d3f07a7c316e2b71dc3e5fc1871bd6da.png"
-  },
-  {
-   "name": "黑晶琉璃",
-   "price": "1000",
-   "limit": "100",
-   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/b/bc/khe20j8lwkt1bg9g4b0gbnsff48g93c.png/100px-100628.png"
+   "name": "神奇的蛋",
+   "price": "36000",
+   "limit": "5",
+   "icon": "https://img.71acg.net/whd~hykb/comm/hd_admin_upload_2982_5390e1a946446e64d929ad89a3ad3eed.png"
   },
   {
    "name": "机械粉尘",
