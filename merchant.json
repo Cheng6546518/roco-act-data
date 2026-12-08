@@ -1,23 +1,17 @@
 {
  "ok": true,
- "fetchedAt": "2026-12-07T21:43:44.827Z",
+ "fetchedAt": "2026-12-08T04:43:17.179Z",
  "source": "onebiji",
- "round": 4,
+ "round": 2,
  "roundLabel": "08:00-12:00",
- "expire": 1796688000000,
+ "expire": 1796716800000,
  "items": [
   {
-   "name": "神奇的蛋",
-   "price": "36000",
-   "limit": "5",
-   "icon": "https://img.71acg.net/whd~hykb/comm/hd_admin_upload_2982_5390e1a946446e64d929ad89a3ad3eed.png"
-  },
-  {
-   "name": "机械粉尘",
+   "name": "虫系粉尘",
    "price": "500",
    "limit": "100",
-   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/1/1c/lcsenwszmlkz002ai6du9f32tbfpi19.png/100px-100138.png"
+   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/c/c0/ihsb7b9pcs210dtaiswlsaxuhe2jfaa.png/100px-100134.png"
   }
  ],
- "open": false
+ "open": true
 }
