@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "ts": 1796814155068,
+  "ts": 1796825764819,
   "activities": [
     {
       "name": "洛克筑梦师",
@@ -279,6 +279,63 @@
           "name": "其乐无穷合影",
           "id": "6b102d65f6821dafe3fc0d44",
           "img": "https://rocomap.cn/public/announcement-1277213378552528951/2a0a50fcb659b3a2ff1f3867ea6971b37a8743c42633842fc38859dd6494cf94.webp"
+        }
+      ]
+    },
+    {
+      "name": "精灵抱抱团集合",
+      "start": "2026-12-11",
+      "end": 1797537600,
+      "pets": [
+        {
+          "name": "幽影树",
+          "id": "66f7c0faa2df66f0080adb9a",
+          "img": "https://rocomap.cn/petIcon/66f7c0faa2df66f0080adb9a_1784171465734.png"
+        },
+        {
+          "name": "小怂猫",
+          "id": "66f7c0faa2df66f0080adc73",
+          "img": "https://rocomap.cn/petIcon/66f7c0faa2df66f0080adc73_1784171253220.png"
+        },
+        {
+          "name": "乌达",
+          "id": "67eb986038a6188e100790da",
+          "img": "https://rocomap.cn/petIcon/67eb986038a6188e100790da_1784171077311.png"
+        },
+        {
+          "name": "怖哭菇",
+          "id": "66f7c0faa2df66f0080adc77",
+          "img": "https://rocomap.cn/petIcon/66f7c0faa2df66f0080adc77_1784171290740.png"
+        }
+      ],
+      "props": [
+        {
+          "name": "能力钥匙",
+          "id": "69d7c1fdac38dce036658c01",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/100009_1775747568963_0.png?expire_at=1775748171&er_sign=4e4cd1617a805d6af59b142d99a83aa3"
+        },
+        {
+          "name": "圣龙代币",
+          "id": "6aeb2e8cdaf8f9c59cbe0467",
+          "img": "https://rocomap.cn/public/announcement-20261104/a8a95935399639d3132f2ff4e58d4b1af2762a8396a7c36a3cd7595bd2a3bee2.png"
+        }
+      ]
+    },
+    {
+      "name": "星光对决·泡泡",
+      "start": "2026-12-14",
+      "end": 1797796800,
+      "pets": [],
+      "props": [
+        {
+          "name": "灵魂环印",
+          "id": "69d7caf83f01ffadfbd971be",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/100909_1775749878040_0.png?expire_at=1775750480&er_sign=317c7a598fae3c9c9c83709320893de3"
+        },
+        {
+          "name": "圣龙代币",
+          "id": "6aeb2e8cdaf8f9c59cbe0467",
+          "img": "https://rocomap.cn/public/announcement-20261104/a8a95935399639d3132f2ff4e58d4b1af2762a8396a7c36a3cd7595bd2a3bee2.png"
         }
       ]
     },
