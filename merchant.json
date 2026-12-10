@@ -1,16 +1,16 @@
 {
  "ok": true,
- "fetchedAt": "2026-12-10T02:52:07.924Z",
+ "fetchedAt": "2026-12-10T05:08:43.215Z",
  "source": "onebiji",
- "round": 1,
+ "round": 2,
  "roundLabel": "08:00-12:00",
- "expire": 1796875200000,
+ "expire": 1796889600000,
  "items": [
   {
-   "name": "武系粉尘",
-   "price": "500",
+   "name": "黄石榴石",
+   "price": "1000",
    "limit": "100",
-   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/2/23/su3uy9wfjwvx3ifjaia3l88j2kjr5mg.png/100px-100135.png"
+   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/f/f3/c5x5f0lgk33ly801m8w1n9aod8ny4sh.png/100px-100683.png"
   }
  ],
  "open": true
