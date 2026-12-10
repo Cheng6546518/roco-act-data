@@ -1,56 +1,7 @@
 {
   "ok": true,
-  "ts": 1796879323094,
+  "ts": 1796936802571,
   "activities": [
-    {
-      "name": "洛克筑梦师",
-      "start": "2026-11-20",
-      "end": 1796932800,
-      "pets": [
-        {
-          "name": "呆呆铃",
-          "id": "6ae816927f3188899a5dee25",
-          "img": "https://rocomap.cn/public/pet-portraits/682f908415fa00b94150f12c7e9dd522d2edf115847c31e7f3e90811a1921c1e.png"
-        },
-        {
-          "name": "跳跳铃",
-          "id": "6ae816947d344044a2844854",
-          "img": "https://rocomap.cn/public/pet-portraits/b3a27cc24d4324eb15792edbb82bed6d638cf0732017531020fe81cdd1b3f945.png"
-        },
-        {
-          "name": "铃兰夫人",
-          "id": "6ae81696f2fa6c299e306ad4",
-          "img": "https://rocomap.cn/public/pet-portraits/36b454da749939f7c936cfed4e169fe86143cba35733631ac36f6ce0554b645e.png"
-        }
-      ],
-      "props": [
-        {
-          "name": "呆呆铃",
-          "id": "6ae81784250dd16277645f23",
-          "img": "https://rocomap.cn/public/prop-icons/0e87df982571e398b6beba9ca71cf8c74fb40c65027c1629f75e4c44c88c584d.png"
-        },
-        {
-          "name": "圣龙代币",
-          "id": "6aeb2e8cdaf8f9c59cbe0467",
-          "img": "https://rocomap.cn/public/announcement-20261104/a8a95935399639d3132f2ff4e58d4b1af2762a8396a7c36a3cd7595bd2a3bee2.png"
-        },
-        {
-          "name": "灵感颜料",
-          "id": "69f3f90ef64c736626c296c3",
-          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/100891_1777596676440_0.png?expire_at=1777597278&er_sign=d8080a9b9dfa309c2b456d743218e0c3"
-        },
-        {
-          "name": "呆呆铃炫彩蛋",
-          "id": "",
-          "img": ""
-        },
-        {
-          "name": "称号前缀「铃兰的」",
-          "id": "",
-          "img": ""
-        }
-      ]
-    },
     {
       "name": "星光对决·可丽希亚",
       "start": "2026-12-07",
