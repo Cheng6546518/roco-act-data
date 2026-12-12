@@ -1,10 +1,10 @@
 {
  "ok": true,
- "fetchedAt": "2026-12-11T10:58:44.128Z",
+ "fetchedAt": "2026-12-12T01:24:34.969Z",
  "source": "onebiji",
- "round": 3,
+ "round": 1,
  "roundLabel": "08:00-12:00",
- "expire": 1796990400000,
+ "expire": 1797048000000,
  "items": [
   {
    "name": "网兜球",
@@ -19,10 +19,10 @@
    "icon": "https://patchwiki.biligame.com/images/rocom/thumb/8/81/7pzswfbn9l7hip6ptdg7f2mo341ztui.png/100px-Img_shaliqiu.png"
   },
   {
-   "name": "虫系粉尘",
-   "price": "500",
-   "limit": "100",
-   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/c/c0/ihsb7b9pcs210dtaiswlsaxuhe2jfaa.png/100px-100134.png"
+   "name": "萌系血脉秘药",
+   "price": "16w",
+   "limit": "3",
+   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/a/a9/f93cxq6r5qxkkt6cs8hc2jaecsj3yy9.png/100px-Xuemai_meng.png"
   }
  ],
  "open": true

@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "ts": 1796986724036,
+  "ts": 1797038674857,
   "activities": [
     {
       "name": "星光对决·可丽希亚",
@@ -321,6 +321,79 @@
           "name": "可爱猿炫彩蛋",
           "id": "",
           "img": ""
+        }
+      ]
+    },
+    {
+      "name": "寻找，圣龙的宝藏！",
+      "start": "2026-12-11",
+      "end": 1798228800,
+      "pets": [],
+      "props": [
+        {
+          "name": "地系灵碎",
+          "id": "69da62bbfe25f8c20529e7f0",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/prop/2/1775919797414.png"
+        },
+        {
+          "name": "草系灵碎",
+          "id": "69da62bbfe25f8c20529e7e8",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/prop/2/1775919773301.png"
+        },
+        {
+          "name": "拼图球",
+          "id": "6ae6c21afbc4c8ef090011eb",
+          "img": "https://rocomap.cn/public/wiki-s5/ac9406aceb000abcd80a654c36c41c8d4297061280848d50e8ddfee3aaaa83d8.png"
+        },
+        {
+          "name": "虫系灵碎",
+          "id": "69da62bbfe25f8c20529e7f5",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/prop/2/1775919800684.png"
+        },
+        {
+          "name": "万能血脉秘药",
+          "id": "69f2d82f59b0dcabb6b70b76",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/xuemai_juzhouxuemai_1778553880310_0.png?expire_at=1778554480&er_sign=37abc0c3c8794ae677a0a626c18f16b7"
+        },
+        {
+          "name": "魔法粉尘",
+          "id": "69d77d4480cfed429539b5f5",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/100201_1775729957432_0.png?expire_at=1775730560&er_sign=a86b3923abf3cf413d313db109fa5b94"
+        },
+        {
+          "name": "水系灵碎",
+          "id": "69da62bbfe25f8c20529e7e9",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/prop/2/1775919774079.png"
+        },
+        {
+          "name": "炫彩精灵蛋",
+          "id": "69d9c9fb6a89879b699d8fe7",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/xuancaidan1_1778577481644_0.png?expire_at=1778578082&er_sign=9869bf3fa7acc5282dbb7bf5e7c88e72"
+        },
+        {
+          "name": "龙系灵碎",
+          "id": "69da62bbfe25f8c20529e7f2",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/prop/2/1775919799074.png"
+        },
+        {
+          "name": "国王球",
+          "id": "67610ed9d8ac54dc9b68608c",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/mmbiz/sz_mmbiz_png/dhh0GGnuf9u5I6YSdnLf1ibyiaPkWxNfsVlic2Qdff3ooKTFWDA3xbBJXABzjeStbKDCTibC2P5kuCFMchdwogb1Iw/640?wx_fmt=png&amp;from=appmsg"
+        },
+        {
+          "name": "火系灵碎",
+          "id": "69d7c1d26d90f331b5cdbd2e",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/100102_1775747523055_0.png?expire_at=1775748125&er_sign=c01c0aeaf9641b6b136fe3b5909cb76d"
+        },
+        {
+          "name": "机械灵碎",
+          "id": "69da62bbfe25f8c20529e7f9",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/prop/2/1775919803044.png"
+        },
+        {
+          "name": "圣龙代币",
+          "id": "6aeb2e8cdaf8f9c59cbe0467",
+          "img": "https://rocomap.cn/public/announcement-20261104/a8a95935399639d3132f2ff4e58d4b1af2762a8396a7c36a3cd7595bd2a3bee2.png"
         }
       ]
     }
