@@ -1,10 +1,10 @@
 {
  "ok": true,
- "fetchedAt": "2026-12-13T08:02:02.232Z",
+ "fetchedAt": "2026-12-13T13:11:08.412Z",
  "source": "onebiji",
- "round": 3,
+ "round": 4,
  "roundLabel": "08:00-12:00",
- "expire": 1797163200000,
+ "expire": 1797177600000,
  "items": [
   {
    "name": "网兜球",
@@ -17,12 +17,6 @@
    "price": "3000",
    "limit": "100",
    "icon": "https://patchwiki.biligame.com/images/rocom/thumb/8/81/7pzswfbn9l7hip6ptdg7f2mo341ztui.png/100px-Img_shaliqiu.png"
-  },
-  {
-   "name": "国王球",
-   "price": "16w",
-   "limit": "3",
-   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/2/2e/jygbfxpdbup5weqy4zaqnyaw2fcfyrq.png/100px-100255.png"
   },
   {
    "name": "紫莲刚玉",
