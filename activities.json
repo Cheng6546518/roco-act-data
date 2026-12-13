@@ -1,54 +1,7 @@
 {
   "ok": true,
-  "ts": 1797167468307,
+  "ts": 1797206212917,
   "activities": [
-    {
-      "name": "星光对决·可丽希亚",
-      "start": "2026-12-07",
-      "end": 1797192000,
-      "pets": [],
-      "props": [
-        {
-          "name": "灵魂环印",
-          "id": "69d7caf83f01ffadfbd971be",
-          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/100909_1775749878040_0.png?expire_at=1775750480&er_sign=317c7a598fae3c9c9c83709320893de3"
-        },
-        {
-          "name": "圣龙代币",
-          "id": "6aeb2e8cdaf8f9c59cbe0467",
-          "img": "https://rocomap.cn/public/announcement-20261104/a8a95935399639d3132f2ff4e58d4b1af2762a8396a7c36a3cd7595bd2a3bee2.png"
-        }
-      ]
-    },
-    {
-      "name": "吸泥鸥大量出没",
-      "start": "2026-12-11",
-      "end": 1797192000,
-      "pets": [
-        {
-          "name": "吸泥鸥",
-          "id": "67e0b9b8037a4b0afffb0fb4",
-          "img": "https://rocomap.cn/petIcon/67e0b9b8037a4b0afffb0fb4_1784171044408.png"
-        },
-        {
-          "name": "泥吼牙",
-          "id": "67eba0c31b5df7e766b04bf5",
-          "img": "https://rocomap.cn/petIcon/67eba0c31b5df7e766b04bf5_1784171043553.png"
-        }
-      ],
-      "props": [
-        {
-          "name": "圣龙代币",
-          "id": "6aeb2e8cdaf8f9c59cbe0467",
-          "img": "https://rocomap.cn/public/announcement-20261104/a8a95935399639d3132f2ff4e58d4b1af2762a8396a7c36a3cd7595bd2a3bee2.png"
-        },
-        {
-          "name": "吸泥鸥炫彩蛋",
-          "id": "",
-          "img": ""
-        }
-      ]
-    },
     {
       "name": "快洛相伴",
       "start": "2026-10-16",
@@ -394,6 +347,35 @@
           "name": "圣龙代币",
           "id": "6aeb2e8cdaf8f9c59cbe0467",
           "img": "https://rocomap.cn/public/announcement-20261104/a8a95935399639d3132f2ff4e58d4b1af2762a8396a7c36a3cd7595bd2a3bee2.png"
+        }
+      ]
+    },
+    {
+      "name": "小翼龙大量出没",
+      "start": "2026-12-25",
+      "end": 1798401600,
+      "pets": [
+        {
+          "name": "小翼龙",
+          "id": "66f7c0faa2df66f0080adc6b",
+          "img": "https://rocomap.cn/petIcon/66f7c0faa2df66f0080adc6b_1784171140346.png"
+        },
+        {
+          "name": "翼龙",
+          "id": "66f7c0faa2df66f0080adc6c",
+          "img": "https://rocomap.cn/petIcon/66f7c0faa2df66f0080adc6c_1784171139227.png"
+        }
+      ],
+      "props": [
+        {
+          "name": "圣龙代币",
+          "id": "6aeb2e8cdaf8f9c59cbe0467",
+          "img": "https://rocomap.cn/public/announcement-20261104/a8a95935399639d3132f2ff4e58d4b1af2762a8396a7c36a3cd7595bd2a3bee2.png"
+        },
+        {
+          "name": "小翼龙炫彩蛋",
+          "id": "",
+          "img": ""
         }
       ]
     }

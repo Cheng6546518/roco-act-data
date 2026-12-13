@@ -1,10 +1,10 @@
 {
  "ok": true,
- "fetchedAt": "2026-12-13T13:11:08.412Z",
+ "fetchedAt": "2026-12-13T23:56:52.989Z",
  "source": "onebiji",
  "round": 4,
  "roundLabel": "08:00-12:00",
- "expire": 1797177600000,
+ "expire": 1797206400000,
  "items": [
   {
    "name": "网兜球",
@@ -25,5 +25,5 @@
    "icon": "https://patchwiki.biligame.com/images/rocom/thumb/9/9c/s7ej54xr4magmv0h0zag15jah6avwlc.png/100px-100682.png"
   }
  ],
- "open": true
+ "open": false
 }
