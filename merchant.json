@@ -1,29 +1,23 @@
 {
  "ok": true,
- "fetchedAt": "2026-12-13T23:56:52.989Z",
+ "fetchedAt": "2026-12-14T06:19:59.547Z",
  "source": "onebiji",
- "round": 4,
+ "round": 2,
  "roundLabel": "08:00-12:00",
- "expire": 1797206400000,
+ "expire": 1797235200000,
  "items": [
   {
-   "name": "网兜球",
-   "price": "3000",
-   "limit": "100",
-   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/4/4b/60uvwzet0brdqlhtoa89domccpbo4hr.png/100px-Img_wangdiuqiu.png"
+   "name": "魔力果",
+   "price": "6000",
+   "limit": "20",
+   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/c/c6/5qe6rcdtfxe1gsrvgj3lrn033athx9p.png/100px-100668.png"
   },
   {
-   "name": "淘沙球",
-   "price": "3000",
+   "name": "虫系粉尘",
+   "price": "500",
    "limit": "100",
-   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/8/81/7pzswfbn9l7hip6ptdg7f2mo341ztui.png/100px-Img_shaliqiu.png"
-  },
-  {
-   "name": "紫莲刚玉",
-   "price": "1000",
-   "limit": "100",
-   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/9/9c/s7ej54xr4magmv0h0zag15jah6avwlc.png/100px-100682.png"
+   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/c/c0/ihsb7b9pcs210dtaiswlsaxuhe2jfaa.png/100px-100134.png"
   }
  ],
- "open": false
+ "open": true
 }
