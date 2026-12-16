@@ -1,22 +1,16 @@
 {
  "ok": true,
- "fetchedAt": "2026-12-16T03:38:48.522Z",
+ "fetchedAt": "2026-12-16T04:29:13.458Z",
  "source": "onebiji",
- "round": 1,
+ "round": 2,
  "roundLabel": "08:00-12:00",
- "expire": 1797393600000,
+ "expire": 1797408000000,
  "items": [
   {
-   "name": "黄石榴石",
+   "name": "蓝晶碧玺",
    "price": "1000",
    "limit": "100",
-   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/f/f3/c5x5f0lgk33ly801m8w1n9aod8ny4sh.png/100px-100683.png"
-  },
-  {
-   "name": "普通粉尘",
-   "price": "500",
-   "limit": "100",
-   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/f/f6/ls7hsygs9epizddf1xo4q9b2iu1dduu.png/100px-100127.png"
+   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/c/c5/k8wzdzechd88qs9bxuvcnyg0pv4tzl4.png/100px-100681.png"
   }
  ],
  "open": true
