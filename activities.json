@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "ts": 1797395353344,
+  "ts": 1797435223074,
   "activities": [
     {
       "name": "精灵印象·老友纪",
@@ -304,6 +304,72 @@
           "name": "机械灵碎",
           "id": "69da62bbfe25f8c20529e7f9",
           "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/prop/2/1775919803044.png"
+        },
+        {
+          "name": "圣龙代币",
+          "id": "6aeb2e8cdaf8f9c59cbe0467",
+          "img": "https://rocomap.cn/public/announcement-20261104/a8a95935399639d3132f2ff4e58d4b1af2762a8396a7c36a3cd7595bd2a3bee2.png"
+        }
+      ]
+    },
+    {
+      "name": "快洛相约，结伴出发",
+      "start": "2026-12-18",
+      "end": 1798387200,
+      "pets": [],
+      "props": [
+        {
+          "name": "爱心炫彩蛋",
+          "id": "",
+          "img": ""
+        },
+        {
+          "name": "限定红包",
+          "id": "",
+          "img": ""
+        },
+        {
+          "name": "集结专属礼包",
+          "id": "",
+          "img": ""
+        },
+        {
+          "name": "完美集结礼",
+          "id": "",
+          "img": ""
+        },
+        {
+          "name": "同行专属礼包",
+          "id": "",
+          "img": ""
+        },
+        {
+          "name": "注册专属礼包",
+          "id": "",
+          "img": ""
+        },
+        {
+          "name": "Q币/现金奖励",
+          "id": "",
+          "img": ""
+        },
+        {
+          "name": "回归专属礼包",
+          "id": "",
+          "img": ""
+        }
+      ]
+    },
+    {
+      "name": "星光对决·萌萌",
+      "start": "2026-12-21",
+      "end": 1798401600,
+      "pets": [],
+      "props": [
+        {
+          "name": "灵魂环印",
+          "id": "69d7caf83f01ffadfbd971be",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/100909_1775749878040_0.png"
         },
         {
           "name": "圣龙代币",
