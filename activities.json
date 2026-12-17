@@ -1,192 +1,7 @@
 {
   "ok": true,
-  "ts": 1797522950017,
+  "ts": 1797538174956,
   "activities": [
-    {
-      "name": "精灵印象·老友纪",
-      "start": "2026-11-27",
-      "end": 1797537600,
-      "pets": [],
-      "props": [
-        {
-          "name": "喵喵",
-          "id": "6afe7739031706382ee96225",
-          "img": "https://rocomap.cn/props/companion-eggs/347e10ef708eaf8e5a280592b0ca916ca6ad77a38873de5deacc5a847c8c4e5d.webp"
-        },
-        {
-          "name": "火花",
-          "id": "6afe7739031706382ee96227",
-          "img": "https://rocomap.cn/props/companion-eggs/8eb643d1f83593c2f1c9d7293356f6d1d0b5584a905e4cc0416010db5f0e02a6.webp"
-        },
-        {
-          "name": "水蓝蓝",
-          "id": "6afe7739031706382ee96226",
-          "img": "https://rocomap.cn/props/companion-eggs/8c84ffb96bce9f374b755e0082c39511f07e25d28dc12c104dd857ae5bdcb56b.webp"
-        }
-      ]
-    },
-    {
-      "name": "阿布的心意",
-      "start": "2026-11-27",
-      "end": 1797537600,
-      "pets": [],
-      "props": [
-        {
-          "name": "老友兑换币",
-          "id": "",
-          "img": ""
-        }
-      ]
-    },
-    {
-      "name": "冰雪大作战",
-      "start": "2026-11-27",
-      "end": 1797537600,
-      "pets": [],
-      "props": [
-        {
-          "name": "液化药剂",
-          "id": "6ae41222e607ff5ae49406c9",
-          "img": "https://rocomap.cn/prop/2/100723_halloween-20261030.png"
-        },
-        {
-          "name": "调温球",
-          "id": "67611129327bfab2b183bbed",
-          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/mmbiz/sz_mmbiz_png/dhh0GGnuf9sSiaZfkAfYzZDmzERiciap0538etZlaGXVJx07NMcP2DBpicfRyVSua8ZibOmO9TxBia6GMOMxfaQcqzeg/640?wx_fmt=p"
-        },
-        {
-          "name": "分光水晶",
-          "id": "69d77a673f01ffadfbd41cc4",
-          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/100796_1775729238502_0.png?expire_at=1775729841&er_sign=ba10ea1c05976f7a41949a045244b2fe"
-        },
-        {
-          "name": "贤者碎晶",
-          "id": "69d77dbb87d884262d947172",
-          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/100722_1775730089503_0.png?expire_at=1775730692&er_sign=11fa20a4dd9dc2e24986a0f947286f29"
-        },
-        {
-          "name": "魔法粉尘",
-          "id": "69d77d4480cfed429539b5f5",
-          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/100201_1775729957432_0.png?expire_at=1775730560&er_sign=a86b3923abf3cf413d313db109fa5b94"
-        },
-        {
-          "name": "冬日星屑",
-          "id": "6b06e714cc54bda3f64bac3c",
-          "img": "https://rocomap.cn/public/announcement-1274615945517596710/0007dc40ec25ae410f8d737aec44b81bcf8dec318d476fcf64079c34cc2d2994.webp"
-        },
-        {
-          "name": "留影沙漏",
-          "id": "6b06e714cc54bda3f64bac3d",
-          "img": "https://rocomap.cn/public/announcement-1274615945517596710/08be6287938f91220b9a56f98bbdacd28c2151abcc2b168569cd575d750692ac.webp"
-        },
-        {
-          "name": "「冬日暖阳」名片",
-          "id": "6b06e714cc54bda3f64bac3f",
-          "img": "https://rocomap.cn/public/announcement-1274615945517596710/68e5603bab6ee5aeba534091e4cc6801ea109d65cb117ef1a09906ab3bfff1e4.webp"
-        },
-        {
-          "name": "冰系炫彩精灵蛋",
-          "id": "",
-          "img": ""
-        }
-      ]
-    },
-    {
-      "name": "命定花种",
-      "start": "2026-12-04",
-      "end": 1797537600,
-      "pets": [
-        {
-          "name": "布灵布灵",
-          "id": "6a9920e251b97c1e61b37369",
-          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/img_Ill_BuLing2_001_Res_1788983499319_0.png?expire_at=1788984099&er_sign=12bf38f898bc6247ccf152024c46caec"
-        },
-        {
-          "name": "影子剪纸",
-          "id": "s5pet2d36a4284f68e9af5c9",
-          "img": "https://rocomap.cn/petIcon/assets/4fbcd12a43e6fe05d22393142bf735d4d8634ae9b82f175600759011b813cfcc.png"
-        },
-        {
-          "name": "​​霹雳迪迪",
-          "id": "6a07d3b28183ca0a9f66d318",
-          "img": "https://rocomap.cn/petIcon/6a07d3b28183ca0a9f66d318_1784170937060.png"
-        }
-      ],
-      "props": [
-        {
-          "name": "分光水晶",
-          "id": "69d77a673f01ffadfbd41cc4",
-          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/100796_1775729238502_0.png?expire_at=1775729841&er_sign=ba10ea1c05976f7a41949a045244b2fe"
-        },
-        {
-          "name": "灵魂环印",
-          "id": "69d7caf83f01ffadfbd971be",
-          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/100909_1775749878040_0.png?expire_at=1775750480&er_sign=317c7a598fae3c9c9c83709320893de3"
-        },
-        {
-          "name": "魔法粉尘",
-          "id": "69d77d4480cfed429539b5f5",
-          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/100201_1775729957432_0.png?expire_at=1775730560&er_sign=a86b3923abf3cf413d313db109fa5b94"
-        },
-        {
-          "name": "命定勇者",
-          "id": "69e96e9f59b0dcabb6f254b2",
-          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/img_MedalIcon_Brave_1776905868882_0.png?expire_at=1776906472&er_sign=d6f7f0ada77a57800c4e78ccb99e1c61"
-        }
-      ]
-    },
-    {
-      "name": "皮卡摄影委托",
-      "start": "2026-12-04",
-      "end": 1797537600,
-      "pets": [],
-      "props": [
-        {
-          "name": "其乐无穷合影",
-          "id": "6b102d65f6821dafe3fc0d44",
-          "img": "https://rocomap.cn/public/announcement-1277213378552528951/2a0a50fcb659b3a2ff1f3867ea6971b37a8743c42633842fc38859dd6494cf94.webp"
-        }
-      ]
-    },
-    {
-      "name": "精灵抱抱团集合",
-      "start": "2026-12-11",
-      "end": 1797537600,
-      "pets": [
-        {
-          "name": "幽影树",
-          "id": "66f7c0faa2df66f0080adb9a",
-          "img": "https://rocomap.cn/petIcon/66f7c0faa2df66f0080adb9a_1784171465734.png"
-        },
-        {
-          "name": "小怂猫",
-          "id": "66f7c0faa2df66f0080adc73",
-          "img": "https://rocomap.cn/petIcon/66f7c0faa2df66f0080adc73_1784171253220.png"
-        },
-        {
-          "name": "乌达",
-          "id": "67eb986038a6188e100790da",
-          "img": "https://rocomap.cn/petIcon/67eb986038a6188e100790da_1784171077311.png"
-        },
-        {
-          "name": "怖哭菇",
-          "id": "66f7c0faa2df66f0080adc77",
-          "img": "https://rocomap.cn/petIcon/66f7c0faa2df66f0080adc77_1784171290740.png"
-        }
-      ],
-      "props": [
-        {
-          "name": "能力钥匙",
-          "id": "69d7c1fdac38dce036658c01",
-          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/100009_1775747568963_0.png?expire_at=1775748171&er_sign=4e4cd1617a805d6af59b142d99a83aa3"
-        },
-        {
-          "name": "圣龙代币",
-          "id": "6aeb2e8cdaf8f9c59cbe0467",
-          "img": "https://rocomap.cn/public/announcement-20261104/a8a95935399639d3132f2ff4e58d4b1af2762a8396a7c36a3cd7595bd2a3bee2.png"
-        }
-      ]
-    },
     {
       "name": "星光对决·泡泡",
       "start": "2026-12-14",
@@ -767,6 +582,49 @@
           "name": "田园幻想合影",
           "id": "6b2283c08f4c861f052301af",
           "img": "https://rocomap.cn/public/announcement-1282408613956026370/825622d6f8ea1e9e32810e5bd518debad4fe8b2dd2929e8e65691bae20cc27ff.webp"
+        }
+      ]
+    },
+    {
+      "name": "领地试炼·圣冠布鲁斯",
+      "start": "2026-12-11",
+      "end": 1798747200,
+      "pets": [],
+      "props": [
+        {
+          "name": "分光水晶",
+          "id": "69d77a673f01ffadfbd41cc4",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/100796_1775729238502_0.png?expire_at=1775729841&er_sign=ba10ea1c05976f7a41949a045244b2fe"
+        },
+        {
+          "name": "许愿星",
+          "id": "69d77ec9fe25f8c205f26b78",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/100870_1775730808596_0.png?expire_at=1775731412&er_sign=bcc1437a58a315edcbc30dc83751a6e1"
+        },
+        {
+          "name": "灵魂环印",
+          "id": "69d7caf83f01ffadfbd971be",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/100909_1775749878040_0.png?expire_at=1775750480&er_sign=317c7a598fae3c9c9c83709320893de3"
+        },
+        {
+          "name": "契约本源",
+          "id": "69d7c3476d90f331b5cdcd93",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/100910_1775747907981_0.png?expire_at=1775748510&er_sign=45a8a6debc2b6da2956ef6085329fc3d"
+        },
+        {
+          "name": "认可之证",
+          "id": "6a3defc67133406e4c0d6a42",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/101001_1782443970148_0.png?expire_at=1782444572&er_sign=6129a7b3584e4bf03b485da854468673"
+        },
+        {
+          "name": "洛克贝",
+          "id": "6a05a461a4a1fa77f6c58f1f",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/1_1778754665874_0.png?expire_at=1778755268&er_sign=a801b03bc1be962d11f2847dc83663bd"
+        },
+        {
+          "name": "圣冠布鲁斯的信物",
+          "id": "6b194f3b7ca7d167d04377dd",
+          "img": "https://rocomap.cn/public/announcement-1279811202413756441/b3ef862057e68ae749b4118f4ed48d7f1a242394761bff7322d52fabbaf4f696.webp"
         }
       ]
     }
