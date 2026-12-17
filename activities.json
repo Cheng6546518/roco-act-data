@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "ts": 1797461385082,
+  "ts": 1797470549204,
   "activities": [
     {
       "name": "精灵印象·老友纪",
@@ -404,6 +404,369 @@
           "name": "小翼龙炫彩蛋",
           "id": "",
           "img": ""
+        }
+      ]
+    },
+    {
+      "name": "为相伴加冕",
+      "start": "2026-11-05",
+      "end": 1798660800,
+      "pets": [],
+      "props": [
+        {
+          "name": "同心相伴",
+          "id": "69e97300d3e20ed34f53dde5",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/img_MedalIcon_petblessing_1776907004647_0.png"
+        },
+        {
+          "name": "精灵稀有卡牌",
+          "id": "69e973581e30f614fde0adc7",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/100884_1776907074205_0.png"
+        }
+      ]
+    },
+    {
+      "name": "王国之约",
+      "start": "2026-11-05",
+      "end": 1798660800,
+      "pets": [],
+      "props": [
+        {
+          "name": "国王球",
+          "id": "67610ed9d8ac54dc9b68608c",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/mmbiz/sz_mmbiz_png/dhh0GGnuf9u5I6YSdnLf1ibyiaPkWxNfsVlic2Qdff3ooKTFWDA3xbBJXABzjeStbKDCTibC2P5kuCFMchdwogb1Iw/640?wx_fmt=png&from=appmsg"
+        },
+        {
+          "name": "棱镜球",
+          "id": "67ea2209d2cf512251ecfc9e",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/mmbiz/sz_mmbiz_png/dhh0GGnuf9vrJA1ziaylFLZ27BnT7SXonSibAQuujbicDZd9FKyDx2XWdFhUOjgAxFf0zwWY4Dqy1nPuSubkvUWkg/640?wx_fmt=png&from=appmsg"
+        },
+        {
+          "name": "四角星炫彩蛋",
+          "id": "",
+          "img": ""
+        },
+        {
+          "name": "爱心炫彩蛋",
+          "id": "",
+          "img": ""
+        },
+        {
+          "name": "方块炫彩蛋",
+          "id": "",
+          "img": ""
+        }
+      ]
+    },
+    {
+      "name": "主题摄影评选赛",
+      "start": "2026-11-07",
+      "end": 1798660800,
+      "pets": [],
+      "props": [
+        {
+          "name": "许愿星",
+          "id": "69d77ec9fe25f8c205f26b78",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/100870_1775730808596_0.png"
+        },
+        {
+          "name": "咔嚓印章",
+          "id": "6aeb2e8cdaf8f9c59cbe0452",
+          "img": "https://rocomap.cn/public/announcement-20261104/05cb2f53f1ccbc271b04ca4883d18d2ffb648432e1400720d7a957b4ff90b329.png"
+        },
+        {
+          "name": "光影印章",
+          "id": "6aeb2e8cdaf8f9c59cbe0453",
+          "img": "https://rocomap.cn/public/announcement-20261104/2676f80a5e897b6eeed814d281ffe2e0d72c26b13a3e4f455016c227deba2169.png"
+        },
+        {
+          "name": "「圣龙摄影达人」头像",
+          "id": "6aeb2e8cdaf8f9c59cbe0458",
+          "img": "https://rocomap.cn/public/announcement-20261104/aa47d5d967695145313c704580f5cbd5386c6642146d04a9e364e4048c040c19.png"
+        },
+        {
+          "name": "「圣龙摄影达人」名片",
+          "id": "6aeb2e8cdaf8f9c59cbe0459",
+          "img": "https://rocomap.cn/public/announcement-20261104/cd552d7cff6acd1190d95762f38fe7c5105a175ee7e16113c38faeb408927951.png"
+        },
+        {
+          "name": "「往日乐园」留影机",
+          "id": "6aeb2e8cdaf8f9c59cbe0456",
+          "img": "https://rocomap.cn/public/announcement-20261104/ed5b6b8a3224caf2b5b543a783dc5ba09ca5f522f78334a065b70ce28db19191.png"
+        },
+        {
+          "name": "「狂欢夜」留影机外观",
+          "id": "6aeb2e8cdaf8f9c59cbe0457",
+          "img": "https://rocomap.cn/public/announcement-20261104/56dfa5f2ad599a043e64c30e4d373a81aefba862145e1f4634a02ba27ddc8036.png"
+        },
+        {
+          "name": "「捣蛋鬼」相框",
+          "id": "6aeb2e8cdaf8f9c59cbe0460",
+          "img": "https://rocomap.cn/public/announcement-20261104/49c722ebba0d1e688f4275546ae2e9c03b281b07b9209e558e7cd8c68b25a198.png"
+        },
+        {
+          "name": "「命运之骰」相框",
+          "id": "6aeb2e8cdaf8f9c59cbe0461",
+          "img": "https://rocomap.cn/public/announcement-20261104/d88fb3058aff29e9af0fb992858364a5b88b97b1689de9194b73382b6b19ad91.png"
+        },
+        {
+          "name": "「悠长假日」相框",
+          "id": "6aeb2e8cdaf8f9c59cbe0462",
+          "img": "https://rocomap.cn/public/announcement-20261104/0ff368ba1f6e8ceff0b8176a1a286ab8fad0da3d3f77fe1238988f0949016045.png"
+        },
+        {
+          "name": "「温暖聚会」相框",
+          "id": "6aeb2e8cdaf8f9c59cbe0463",
+          "img": "https://rocomap.cn/public/announcement-20261104/51f2b6fc614bf5de64d63e6366a6e09e4986db4b2f115d40ac1f060b8268aa29.png"
+        },
+        {
+          "name": "「闪亮登场」相框",
+          "id": "6aeb2e8cdaf8f9c59cbe0464",
+          "img": "https://rocomap.cn/public/announcement-20261104/1c8c6236be29c5ebc56f6fda363af0495b5c80e013e39492213e558aa6c3e0b0.png"
+        },
+        {
+          "name": "「新的篇章」相框",
+          "id": "6aeb2e8cdaf8f9c59cbe0465",
+          "img": "https://rocomap.cn/public/announcement-20261104/1ab7a3545a8ee3522035c848969a605a111ffdf312a49ef4c416f1bf62c17b03.png"
+        },
+        {
+          "name": "「田园意趣」相框",
+          "id": "6aeb2e8cdaf8f9c59cbe0466",
+          "img": "https://rocomap.cn/public/announcement-20261104/dda046d038b570f9a2c7950e5bda5c5035cdb9b4c66a869f14e2316e884ae245.png"
+        },
+        {
+          "name": "「狂欢摄影达人」头像",
+          "id": "",
+          "img": ""
+        },
+        {
+          "name": "「狂欢摄影达人」名片",
+          "id": "",
+          "img": ""
+        },
+        {
+          "name": "时装「扬帆远航」",
+          "id": "",
+          "img": ""
+        },
+        {
+          "name": "时装「乘风远航」",
+          "id": "",
+          "img": ""
+        },
+        {
+          "name": "名片趣味贴纸",
+          "id": "",
+          "img": ""
+        },
+        {
+          "name": "时装「糖心暖阳」",
+          "id": "",
+          "img": ""
+        },
+        {
+          "name": "时装「冬日暖阳」",
+          "id": "",
+          "img": ""
+        },
+        {
+          "name": "聊天表情",
+          "id": "",
+          "img": ""
+        },
+        {
+          "name": "浅紫橙炫彩蛋",
+          "id": "",
+          "img": ""
+        }
+      ]
+    },
+    {
+      "name": "S2赛季重逢",
+      "start": "2026-11-30",
+      "end": 1798660800,
+      "pets": [
+        {
+          "name": "机幕方舟",
+          "id": "6a08493457da6ea0f1e93949",
+          "img": "https://rocomap.cn/petIcon/6a08493457da6ea0f1e93949_1784170978099.png"
+        },
+        {
+          "name": "叮叮恶魔",
+          "id": "6a0e974ca4a1fa77f6a1fa4d",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/JL_dingdingemo_yise_1779341129316_0.png?expire_at=1779341731&er_sign=c7e9351b68d2300eb0aeaae584c91e54"
+        },
+        {
+          "name": "白金独角兽",
+          "id": "6a0e93d6b4f78da9a33dc8ed",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/JL_baijindujiaoshou_yise_1779340237754_0.png?expire_at=1779340839&er_sign=8c77a7491de86184212369f84e10d8d9"
+        },
+        {
+          "name": "幽影树",
+          "id": "6a0e95a19922195956e85ae2",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/JL_youlingshu_yise_1779340799745_0.png?expire_at=1779341404&er_sign=fb7276959a5ccda087bddd3bbdead6c2"
+        },
+        {
+          "name": "尖嘴狐仙",
+          "id": "6a0e9319c0f5e667e4311044",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/JL_jianzuihuxian_yise_1779340048036_0.png?expire_at=1779340652&er_sign=9f4d3574e1dffb0520f27463a0554a44"
+        },
+        {
+          "name": "朔夜伊芙",
+          "id": "6a0e96c40ee804a47ea3bb5a",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/JL_ziyemeiying_yise_1779340992748_0.png?expire_at=1779341595&er_sign=1e6225b1ed386d76c180aedd2e07feea"
+        },
+        {
+          "name": "菊花梨",
+          "id": "6a0e95593915db3435d52b32",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/JL_juhuali_yise_1779340623921_0.png?expire_at=1779341228&er_sign=96f40809623160aac3c34ea5dbcbd4c4"
+        },
+        {
+          "name": "帅帅魔偶",
+          "id": "6a07e0bb57da6ea0f1e189bd",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/JL_shuaishuaimoou_yise_1779361067933_0.png?expire_at=1779361669&er_sign=66a44b83e3153a62015604d69633dced"
+        },
+        {
+          "name": "嘟嘟锅",
+          "id": "6a0e95008183ca0a9ff50242",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/JL_duudguo_yise_1779340533837_0.png?expire_at=1779341137&er_sign=f15a67a9e6844e0cf262be517cd511e8"
+        },
+        {
+          "name": "公平鸽",
+          "id": "6a0e92330ee804a47ea363f4",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/JL_gongpingge_yise_1779339803934_0.png?expire_at=1779340410&er_sign=8d3ac35725bfa74fdccc5c6623ae7837"
+        },
+        {
+          "name": "加油蟹",
+          "id": "6a07e77e3915db34353e049b",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/JL_jiayouxie_yise_1779357265271_0.png?expire_at=1779357866&er_sign=b5afaf737788a3de3c097b6b2277ae31"
+        },
+        {
+          "name": "加油蟹",
+          "id": "6a0ed4b47c40be03102dce25",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/JL_jiayouxiedanzhi_yise_1779356814311_0.png?expire_at=1779357416&er_sign=2618d38a8289c885cbfafadf75a0ba51"
+        },
+        {
+          "name": "烟花伯爵",
+          "id": "6a07d6c38183ca0a9f67339e",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/JL_yanhuabojue_yise_1779357657555_0.png?expire_at=1779358258&er_sign=78ec1cfb1291477d44678b5def759fa4"
+        },
+        {
+          "name": "咕德帽帽",
+          "id": "6a07deb82e7f84ab1d20811e",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/JL_gudemaomao_ysie_1779359940019_0.png?expire_at=1779360541&er_sign=2c0c13f9f70ad0da60ed357fb778d887"
+        },
+        {
+          "name": "巨鼓象",
+          "id": "6a07d0318183ca0a9f6662cd",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/JL_juguxiang_yise_1779360743142_0.png?expire_at=1779361344&er_sign=dc5ec558802be1fd5e8e948dc1479092"
+        },
+        {
+          "name": "音碟吼",
+          "id": "6a07d2b4c0f5e667e48c9493",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/JL_yindiehou_yise_1779356045098_0.png?expire_at=1779356646&er_sign=84b2bd100114b005470325f1d058f13e"
+        },
+        {
+          "name": "​​霹雳迪迪",
+          "id": "6a07d4ba7c40be03108f8db8",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/JL_pilididi_yise_1779360285099_0.png?expire_at=1779360887&er_sign=a5f21e53558c57b2ea249ef5ba31ea92"
+        },
+        {
+          "name": "小丑公爵",
+          "id": "6a07e4820ee804a47effb837",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/JL_xiaochougongjue_yise_1779358422632_0.png?expire_at=1779359024&er_sign=4d224f1ec45f97c4581e2c4b4f6380be"
+        }
+      ],
+      "props": [
+        {
+          "name": "钨丝贝贝",
+          "id": "6ae6e2540f488e1669b40fcb",
+          "img": "https://rocomap.cn/public/wiki-s5/09e8fb870a4b878ab860278ea65a9720037f810a513bd7a9815d5168318b39da.png"
+        },
+        {
+          "name": "钨丝贝贝的记忆",
+          "id": "6b06e714cc54bda3f64bac3b",
+          "img": "https://rocomap.cn/public/announcement-1274615945517596710/6d85587f1f2b919e2cbc287d84db40623b1c6d631a4329552965d1886749da1b.webp"
+        }
+      ]
+    },
+    {
+      "name": "洛克新鲜事",
+      "start": "2026-12-14",
+      "end": 1798660800,
+      "pets": [],
+      "props": [
+        {
+          "name": "国王球",
+          "id": "67610ed9d8ac54dc9b68608c",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/mmbiz/sz_mmbiz_png/dhh0GGnuf9u5I6YSdnLf1ibyiaPkWxNfsVlic2Qdff3ooKTFWDA3xbBJXABzjeStbKDCTibC2P5kuCFMchdwogb1Iw/640?wx_fmt=png&amp;from=appmsg"
+        },
+        {
+          "name": "洛克贝",
+          "id": "6a05a461a4a1fa77f6c58f1f",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/1_1778754665874_0.png?expire_at=1778755268&er_sign=a801b03bc1be962d11f2847dc83663bd"
+        }
+      ]
+    },
+    {
+      "name": "命定花种",
+      "start": "2026-12-18",
+      "end": 1798660800,
+      "pets": [
+        {
+          "name": "鸡麻麻",
+          "id": "s5pet718eaf8cec9a3b72ebf",
+          "img": "https://rocomap.cn/petIcon/assets/eecf74d2fb078e05b992c73b9b691746dabf8e85ebc940496194d10307e2e117.png"
+        },
+        {
+          "name": "稻草守护者",
+          "id": "6a54bb4d8cb9e8c43b0d41fd",
+          "img": "https://rocomap.cn/petIcon/6a54bb4d8cb9e8c43b0d41fd_1784170905580.png"
+        },
+        {
+          "name": "燃薪虫",
+          "id": "66f7c0faa2df66f0080adca3",
+          "img": "https://rocomap.cn/petIcon/66f7c0faa2df66f0080adca3_1784171006059.png"
+        },
+        {
+          "name": "冬虫夏瓜",
+          "id": "s5pet62a990cd998fecee7b0",
+          "img": "https://rocomap.cn/petIcon/assets/026deb55f9eefdfc3ccf4eab4845d8a2f92b79a016b5e1eaea628e44e2c4aa38.png"
+        }
+      ],
+      "props": [
+        {
+          "name": "分光水晶",
+          "id": "69d77a673f01ffadfbd41cc4",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/100796_1775729238502_0.png"
+        },
+        {
+          "name": "灵魂环印",
+          "id": "69d7caf83f01ffadfbd971be",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/100909_1775749878040_0.png"
+        },
+        {
+          "name": "魔法粉尘",
+          "id": "69d77d4480cfed429539b5f5",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/100201_1775729957432_0.png"
+        },
+        {
+          "name": "命定勇者",
+          "id": "69e96e9f59b0dcabb6f254b2",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/img_MedalIcon_Brave_1776905868882_0.png"
+        }
+      ]
+    },
+    {
+      "name": "皮卡摄影委托",
+      "start": "2026-12-18",
+      "end": 1798660800,
+      "pets": [],
+      "props": [
+        {
+          "name": "田园幻想合影",
+          "id": "6b2283c08f4c861f052301af",
+          "img": "https://rocomap.cn/public/announcement-1282408613956026370/825622d6f8ea1e9e32810e5bd518debad4fe8b2dd2929e8e65691bae20cc27ff.webp"
         }
       ]
     }
