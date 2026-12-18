@@ -1,10 +1,10 @@
 {
  "ok": true,
- "fetchedAt": "2026-12-18T15:59:16.353Z",
+ "fetchedAt": "2026-12-18T20:20:44.197Z",
  "source": "onebiji",
  "round": 4,
  "roundLabel": "08:00-12:00",
- "expire": 1797609600000,
+ "expire": 1797638400000,
  "items": [
   {
    "name": "调温球",
@@ -25,5 +25,5 @@
    "icon": "https://patchwiki.biligame.com/images/rocom/thumb/c/c6/5qe6rcdtfxe1gsrvgj3lrn033athx9p.png/100px-100668.png"
   }
  ],
- "open": true
+ "open": false
 }
