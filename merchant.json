@@ -1,10 +1,10 @@
 {
  "ok": true,
- "fetchedAt": "2026-12-18T05:03:12.301Z",
+ "fetchedAt": "2026-12-18T09:54:19.567Z",
  "source": "onebiji",
- "round": 2,
+ "round": 3,
  "roundLabel": "08:00-12:00",
- "expire": 1797580800000,
+ "expire": 1797595200000,
  "items": [
   {
    "name": "调温球",
@@ -13,10 +13,16 @@
    "icon": "https://patchwiki.biligame.com/images/rocom/thumb/0/0d/2fx8i8qxb62s1sj8dn08h9vhsnsim1t.png/100px-Img_tiaowenqiu.png"
   },
   {
-   "name": "魔力果",
-   "price": "6000",
-   "limit": "20",
-   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/c/c6/5qe6rcdtfxe1gsrvgj3lrn033athx9p.png/100px-100668.png"
+   "name": "神奇的蛋",
+   "price": "36000",
+   "limit": "5",
+   "icon": "https://img.71acg.net/whd~hykb/comm/hd_admin_upload_2982_5390e1a946446e64d929ad89a3ad3eed.png"
+  },
+  {
+   "name": "恶系粉尘",
+   "price": "500",
+   "limit": "100",
+   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/e/ec/mbugzr13ol6m9ay5focjw9kctt14g5h.png/100px-100125.png"
   }
  ],
  "open": true
