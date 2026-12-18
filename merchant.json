@@ -1,23 +1,29 @@
 {
  "ok": true,
- "fetchedAt": "2026-12-17T23:43:45.894Z",
+ "fetchedAt": "2026-12-18T03:05:48.638Z",
  "source": "onebiji",
- "round": 4,
+ "round": 1,
  "roundLabel": "08:00-12:00",
- "expire": 1797552000000,
+ "expire": 1797566400000,
  "items": [
-  {
-   "name": "国王球",
-   "price": "16w",
-   "limit": "3",
-   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/2/2e/jygbfxpdbup5weqy4zaqnyaw2fcfyrq.png/100px-100255.png"
-  },
   {
    "name": "紫莲刚玉",
    "price": "1000",
    "limit": "100",
    "icon": "https://patchwiki.biligame.com/images/rocom/thumb/9/9c/s7ej54xr4magmv0h0zag15jah6avwlc.png/100px-100682.png"
+  },
+  {
+   "name": "调温球",
+   "price": "3000",
+   "limit": "200",
+   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/0/0d/2fx8i8qxb62s1sj8dn08h9vhsnsim1t.png/100px-Img_tiaowenqiu.png"
+  },
+  {
+   "name": "普通粉尘",
+   "price": "500",
+   "limit": "100",
+   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/f/f6/ls7hsygs9epizddf1xo4q9b2iu1dduu.png/100px-100127.png"
   }
  ],
- "open": false
+ "open": true
 }
