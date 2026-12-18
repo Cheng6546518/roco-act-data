@@ -1,17 +1,11 @@
 {
  "ok": true,
- "fetchedAt": "2026-12-18T03:05:48.638Z",
+ "fetchedAt": "2026-12-18T05:03:12.301Z",
  "source": "onebiji",
- "round": 1,
+ "round": 2,
  "roundLabel": "08:00-12:00",
- "expire": 1797566400000,
+ "expire": 1797580800000,
  "items": [
-  {
-   "name": "紫莲刚玉",
-   "price": "1000",
-   "limit": "100",
-   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/9/9c/s7ej54xr4magmv0h0zag15jah6avwlc.png/100px-100682.png"
-  },
   {
    "name": "调温球",
    "price": "3000",
@@ -19,10 +13,10 @@
    "icon": "https://patchwiki.biligame.com/images/rocom/thumb/0/0d/2fx8i8qxb62s1sj8dn08h9vhsnsim1t.png/100px-Img_tiaowenqiu.png"
   },
   {
-   "name": "普通粉尘",
-   "price": "500",
-   "limit": "100",
-   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/f/f6/ls7hsygs9epizddf1xo4q9b2iu1dduu.png/100px-100127.png"
+   "name": "魔力果",
+   "price": "6000",
+   "limit": "20",
+   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/c/c6/5qe6rcdtfxe1gsrvgj3lrn033athx9p.png/100px-100668.png"
   }
  ],
  "open": true
