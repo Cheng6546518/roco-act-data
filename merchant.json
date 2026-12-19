@@ -1,10 +1,10 @@
 {
  "ok": true,
- "fetchedAt": "2026-12-19T04:55:34.061Z",
+ "fetchedAt": "2026-12-19T08:56:28.649Z",
  "source": "onebiji",
- "round": 2,
+ "round": 3,
  "roundLabel": "08:00-12:00",
- "expire": 1797667200000,
+ "expire": 1797681600000,
  "items": [
   {
    "name": "调温球",
@@ -13,22 +13,16 @@
    "icon": "https://patchwiki.biligame.com/images/rocom/thumb/0/0d/2fx8i8qxb62s1sj8dn08h9vhsnsim1t.png/100px-Img_tiaowenqiu.png"
   },
   {
-   "name": "蓝晶碧玺",
-   "price": "1000",
-   "limit": "100",
-   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/c/c5/k8wzdzechd88qs9bxuvcnyg0pv4tzl4.png/100px-100681.png"
-  },
-  {
    "name": "魔力果",
    "price": "6000",
    "limit": "20",
    "icon": "https://patchwiki.biligame.com/images/rocom/thumb/c/c6/5qe6rcdtfxe1gsrvgj3lrn033athx9p.png/100px-100668.png"
   },
   {
-   "name": "神奇的蛋",
-   "price": "36000",
-   "limit": "5",
-   "icon": "https://img.71acg.net/whd~hykb/comm/hd_admin_upload_2982_5390e1a946446e64d929ad89a3ad3eed.png"
+   "name": "冰系粉尘",
+   "price": "500",
+   "limit": "100",
+   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/a/a9/no0rhm0wky3e406wni3ef13z6zvfxw1.png/100px-100130.png"
   }
  ],
  "open": true
