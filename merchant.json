@@ -1,10 +1,10 @@
 {
  "ok": true,
- "fetchedAt": "2026-12-19T14:49:45.740Z",
+ "fetchedAt": "2026-12-19T18:57:48.800Z",
  "source": "onebiji",
  "round": 4,
  "roundLabel": "08:00-12:00",
- "expire": 1797696000000,
+ "expire": 1797724800000,
  "items": [
   {
    "name": "调温球",
@@ -25,5 +25,5 @@
    "icon": "https://patchwiki.biligame.com/images/rocom/thumb/3/31/79r65pjlgs4boduwx17vu94sqn0i2t6.png/100px-Xuemai_youling.png"
   }
  ],
- "open": true
+ "open": false
 }
