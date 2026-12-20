@@ -1,10 +1,10 @@
 {
  "ok": true,
- "fetchedAt": "2026-12-19T22:56:08.945Z",
+ "fetchedAt": "2026-12-20T00:16:21.333Z",
  "source": "onebiji",
- "round": 4,
+ "round": 1,
  "roundLabel": "08:00-12:00",
- "expire": 1797724800000,
+ "expire": 1797739200000,
  "items": [
   {
    "name": "调温球",
@@ -13,17 +13,17 @@
    "icon": "https://patchwiki.biligame.com/images/rocom/thumb/0/0d/2fx8i8qxb62s1sj8dn08h9vhsnsim1t.png/100px-Img_tiaowenqiu.png"
   },
   {
-   "name": "蓝晶碧玺",
-   "price": "1000",
-   "limit": "100",
-   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/c/c5/k8wzdzechd88qs9bxuvcnyg0pv4tzl4.png/100px-100681.png"
-  },
-  {
-   "name": "幽系血脉秘药",
+   "name": "龙系血脉秘药",
    "price": "16w",
    "limit": "3",
-   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/3/31/79r65pjlgs4boduwx17vu94sqn0i2t6.png/100px-Xuemai_youling.png"
+   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/c/c5/88wm27imouqbkxv6d9tlof24xs20nrv.png/100px-Xuemai_long.png"
+  },
+  {
+   "name": "武系粉尘",
+   "price": "500",
+   "limit": "100",
+   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/2/23/su3uy9wfjwvx3ifjaia3l88j2kjr5mg.png/100px-100135.png"
   }
  ],
- "open": false
+ "open": true
 }
