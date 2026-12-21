@@ -1,16 +1,28 @@
 {
  "ok": true,
- "fetchedAt": "2026-12-21T01:45:32.647Z",
+ "fetchedAt": "2026-12-21T05:17:26.634Z",
  "source": "onebiji",
- "round": 1,
+ "round": 2,
  "roundLabel": "08:00-12:00",
- "expire": 1797825600000,
+ "expire": 1797840000000,
  "items": [
   {
-   "name": "幻系血脉秘药",
+   "name": "黄石榴石",
+   "price": "1000",
+   "limit": "100",
+   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/f/f3/c5x5f0lgk33ly801m8w1n9aod8ny4sh.png/100px-100683.png"
+  },
+  {
+   "name": "蓝晶碧玺",
+   "price": "1000",
+   "limit": "100",
+   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/c/c5/k8wzdzechd88qs9bxuvcnyg0pv4tzl4.png/100px-100681.png"
+  },
+  {
+   "name": "地系血脉秘药",
    "price": "16w",
    "limit": "3",
-   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/f/f5/osnobm6foxcvyf5t5304fz3ozr2w8cp.png/100px-Xuemai_huan.png"
+   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/1/17/808i7ggttfttqexttmvtmdknqszrb7t.png/100px-Xuemai_yanshi.png"
   }
  ],
  "open": true
