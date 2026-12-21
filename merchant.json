@@ -1,29 +1,17 @@
 {
  "ok": true,
- "fetchedAt": "2026-12-20T23:22:06.301Z",
+ "fetchedAt": "2026-12-21T01:45:32.647Z",
  "source": "onebiji",
- "round": 4,
+ "round": 1,
  "roundLabel": "08:00-12:00",
- "expire": 1797811200000,
+ "expire": 1797825600000,
  "items": [
   {
-   "name": "调温球",
-   "price": "3000",
-   "limit": "200",
-   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/0/0d/2fx8i8qxb62s1sj8dn08h9vhsnsim1t.png/100px-Img_tiaowenqiu.png"
-  },
-  {
-   "name": "紫莲刚玉",
-   "price": "1000",
-   "limit": "100",
-   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/9/9c/s7ej54xr4magmv0h0zag15jah6avwlc.png/100px-100682.png"
-  },
-  {
-   "name": "神奇的蛋",
-   "price": "36000",
-   "limit": "5",
-   "icon": "https://img.71acg.net/whd~hykb/comm/hd_admin_upload_2982_5390e1a946446e64d929ad89a3ad3eed.png"
+   "name": "幻系血脉秘药",
+   "price": "16w",
+   "limit": "3",
+   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/f/f5/osnobm6foxcvyf5t5304fz3ozr2w8cp.png/100px-Xuemai_huan.png"
   }
  ],
- "open": false
+ "open": true
 }
