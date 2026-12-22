@@ -1,16 +1,16 @@
 {
  "ok": true,
- "fetchedAt": "2026-12-22T02:03:25.848Z",
+ "fetchedAt": "2026-12-22T07:10:24.523Z",
  "source": "onebiji",
- "round": 1,
+ "round": 2,
  "roundLabel": "08:00-12:00",
- "expire": 1797912000000,
+ "expire": 1797926400000,
  "items": [
   {
-   "name": "黄石榴石",
-   "price": "1000",
-   "limit": "100",
-   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/f/f3/c5x5f0lgk33ly801m8w1n9aod8ny4sh.png/100px-100683.png"
+   "name": "魔力果",
+   "price": "6000",
+   "limit": "20",
+   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/c/c6/5qe6rcdtfxe1gsrvgj3lrn033athx9p.png/100px-100668.png"
   }
  ],
  "open": true
