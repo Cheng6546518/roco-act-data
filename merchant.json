@@ -1,10 +1,10 @@
 {
  "ok": true,
- "fetchedAt": "2026-12-22T15:46:12.377Z",
+ "fetchedAt": "2026-12-22T20:55:18.998Z",
  "source": "onebiji",
  "round": 4,
  "roundLabel": "08:00-12:00",
- "expire": 1797955200000,
+ "expire": 1797984000000,
  "items": [
   {
    "name": "紫莲刚玉",
@@ -19,5 +19,5 @@
    "icon": "https://patchwiki.biligame.com/images/rocom/thumb/2/26/58llleh28pa33kxom2cub80nnf0y9zd.png/100px-100137.png"
   }
  ],
- "open": true
+ "open": false
 }
