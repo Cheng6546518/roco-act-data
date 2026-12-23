@@ -1,10 +1,10 @@
 {
  "ok": true,
- "fetchedAt": "2026-12-23T15:41:28.675Z",
+ "fetchedAt": "2026-12-23T20:06:27.373Z",
  "source": "onebiji",
  "round": 4,
  "roundLabel": "08:00-12:00",
- "expire": 1798041600000,
+ "expire": 1798070400000,
  "items": [
   {
    "name": "国王球",
@@ -19,5 +19,5 @@
    "icon": "https://patchwiki.biligame.com/images/rocom/thumb/f/f3/c5x5f0lgk33ly801m8w1n9aod8ny4sh.png/100px-100683.png"
   }
  ],
- "open": true
+ "open": false
 }
