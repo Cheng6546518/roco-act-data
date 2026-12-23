@@ -1,28 +1,16 @@
 {
  "ok": true,
- "fetchedAt": "2026-12-23T00:52:44.169Z",
+ "fetchedAt": "2026-12-23T05:48:53.022Z",
  "source": "onebiji",
- "round": 1,
+ "round": 2,
  "roundLabel": "08:00-12:00",
- "expire": 1797998400000,
+ "expire": 1798012800000,
  "items": [
-  {
-   "name": "魔力果",
-   "price": "6000",
-   "limit": "20",
-   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/c/c6/5qe6rcdtfxe1gsrvgj3lrn033athx9p.png/100px-100668.png"
-  },
   {
    "name": "神奇的蛋",
    "price": "36000",
    "limit": "5",
    "icon": "https://img.71acg.net/whd~hykb/comm/hd_admin_upload_2982_5390e1a946446e64d929ad89a3ad3eed.png"
-  },
-  {
-   "name": "水系粉尘",
-   "price": "500",
-   "limit": "100",
-   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/c/c7/4fxef31uslze9psd9375td9zbqtbllv.png/100px-100123.png"
   }
  ],
  "open": true
