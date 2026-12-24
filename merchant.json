@@ -1,10 +1,10 @@
 {
  "ok": true,
- "fetchedAt": "2026-12-24T15:37:40.619Z",
+ "fetchedAt": "2026-12-24T20:22:05.576Z",
  "source": "onebiji",
  "round": 4,
  "roundLabel": "08:00-12:00",
- "expire": 1798128000000,
+ "expire": 1798156800000,
  "items": [
   {
    "name": "魔力果",
@@ -19,5 +19,5 @@
    "icon": "https://patchwiki.biligame.com/images/rocom/thumb/2/2f/2sux0g15uo8at77bwpoxrg32rv3l4dz.png/100px-100132.png"
   }
  ],
- "open": true
+ "open": false
 }
