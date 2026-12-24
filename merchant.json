@@ -1,28 +1,22 @@
 {
  "ok": true,
- "fetchedAt": "2026-12-24T06:54:20.599Z",
+ "fetchedAt": "2026-12-24T14:30:21.751Z",
  "source": "onebiji",
- "round": 2,
+ "round": 4,
  "roundLabel": "08:00-12:00",
- "expire": 1798099200000,
+ "expire": 1798128000000,
  "items": [
   {
-   "name": "蓝晶碧玺",
-   "price": "1000",
-   "limit": "100",
-   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/c/c5/k8wzdzechd88qs9bxuvcnyg0pv4tzl4.png/100px-100681.png"
+   "name": "魔力果",
+   "price": "6000",
+   "limit": "20",
+   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/c/c6/5qe6rcdtfxe1gsrvgj3lrn033athx9p.png/100px-100668.png"
   },
   {
-   "name": "紫莲刚玉",
-   "price": "1000",
+   "name": "电系粉尘",
+   "price": "500",
    "limit": "100",
-   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/9/9c/s7ej54xr4magmv0h0zag15jah6avwlc.png/100px-100682.png"
-  },
-  {
-   "name": "机械血脉秘药",
-   "price": "16w",
-   "limit": "3",
-   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/5/56/12jc1mzlz7nhgnterqdk6bgm6rofibn.png/100px-Xuemai_gang.png"
+   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/2/2f/2sux0g15uo8at77bwpoxrg32rv3l4dz.png/100px-100132.png"
   }
  ],
  "open": true
