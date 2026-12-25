@@ -1,10 +1,10 @@
 {
  "ok": true,
- "fetchedAt": "2026-12-25T15:38:04.954Z",
+ "fetchedAt": "2026-12-25T19:58:11.445Z",
  "source": "onebiji",
  "round": 4,
  "roundLabel": "08:00-12:00",
- "expire": 1798214400000,
+ "expire": 1798243200000,
  "items": [
   {
    "name": "好战球",
@@ -37,5 +37,5 @@
    "icon": "https://patchwiki.biligame.com/images/rocom/thumb/3/35/5mp1ohcm72pgsxax5kq3x1aophw3lh0.png/100px-100136.png"
   }
  ],
- "open": true
+ "open": false
 }
