@@ -1,10 +1,10 @@
 {
  "ok": true,
- "fetchedAt": "2026-12-26T14:50:31.984Z",
+ "fetchedAt": "2026-12-26T16:42:46.464Z",
  "source": "onebiji",
  "round": 4,
  "roundLabel": "08:00-12:00",
- "expire": 1798300800000,
+ "expire": 1798329600000,
  "items": [
   {
    "name": "好战球",
@@ -25,5 +25,5 @@
    "icon": "https://patchwiki.biligame.com/images/rocom/thumb/2/26/fbfwlhncfo0pstpv3ibxn1mj3ayg6di.png/100px-Xuemai_shoulingxuemai.png"
   }
  ],
- "open": true
+ "open": false
 }
