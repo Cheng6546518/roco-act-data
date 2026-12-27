@@ -1,54 +1,7 @@
 {
   "ok": true,
-  "ts": 1798396696550,
+  "ts": 1798403590766,
   "activities": [
-    {
-      "name": "星光对决·萌萌",
-      "start": "2026-12-21",
-      "end": 1798401600,
-      "pets": [],
-      "props": [
-        {
-          "name": "灵魂环印",
-          "id": "69d7caf83f01ffadfbd971be",
-          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/100909_1775749878040_0.png"
-        },
-        {
-          "name": "圣龙代币",
-          "id": "6aeb2e8cdaf8f9c59cbe0467",
-          "img": "https://rocomap.cn/public/announcement-20261104/a8a95935399639d3132f2ff4e58d4b1af2762a8396a7c36a3cd7595bd2a3bee2.png"
-        }
-      ]
-    },
-    {
-      "name": "小翼龙大量出没",
-      "start": "2026-12-25",
-      "end": 1798401600,
-      "pets": [
-        {
-          "name": "小翼龙",
-          "id": "66f7c0faa2df66f0080adc6b",
-          "img": "https://rocomap.cn/petIcon/66f7c0faa2df66f0080adc6b_1784171140346.png"
-        },
-        {
-          "name": "翼龙",
-          "id": "66f7c0faa2df66f0080adc6c",
-          "img": "https://rocomap.cn/petIcon/66f7c0faa2df66f0080adc6c_1784171139227.png"
-        }
-      ],
-      "props": [
-        {
-          "name": "圣龙代币",
-          "id": "6aeb2e8cdaf8f9c59cbe0467",
-          "img": "https://rocomap.cn/public/announcement-20261104/a8a95935399639d3132f2ff4e58d4b1af2762a8396a7c36a3cd7595bd2a3bee2.png"
-        },
-        {
-          "name": "小翼龙炫彩蛋",
-          "id": "",
-          "img": ""
-        }
-      ]
-    },
     {
       "name": "为相伴加冕",
       "start": "2026-11-05",
