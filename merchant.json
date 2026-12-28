@@ -1,16 +1,16 @@
 {
  "ok": true,
- "fetchedAt": "2026-12-28T02:30:36.649Z",
+ "fetchedAt": "2026-12-28T05:58:57.669Z",
  "source": "onebiji",
- "round": 1,
+ "round": 2,
  "roundLabel": "08:00-12:00",
- "expire": 1798430400000,
+ "expire": 1798444800000,
  "items": [
   {
-   "name": "机械粉尘",
+   "name": "冰系粉尘",
    "price": "500",
    "limit": "100",
-   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/1/1c/lcsenwszmlkz002ai6du9f32tbfpi19.png/100px-100138.png"
+   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/a/a9/no0rhm0wky3e406wni3ef13z6zvfxw1.png/100px-100130.png"
   }
  ],
  "open": true
