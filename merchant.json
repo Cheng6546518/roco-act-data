@@ -1,16 +1,16 @@
 {
  "ok": true,
- "fetchedAt": "2026-12-30T07:28:43.265Z",
+ "fetchedAt": "2026-12-30T15:29:17.885Z",
  "source": "onebiji",
- "round": 2,
+ "round": 4,
  "roundLabel": "08:00-12:00",
- "expire": 1798617600000,
+ "expire": 1798646400000,
  "items": [
   {
-   "name": "紫莲刚玉",
-   "price": "1000",
+   "name": "幻系粉尘",
+   "price": "500",
    "limit": "100",
-   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/9/9c/s7ej54xr4magmv0h0zag15jah6avwlc.png/100px-100682.png"
+   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/2/24/sgt0lc5llwfvlcmjhr1awhwq6st35fj.png/100px-100139.png"
   }
  ],
  "open": true
