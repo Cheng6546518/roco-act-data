@@ -1,7 +1,25 @@
 {
   "ok": true,
-  "ts": 1798696811377,
+  "ts": 1798709972976,
   "activities": [
+    {
+      "name": "烟花大会·点亮2027",
+      "start": "2026-12-31",
+      "end": 1798736399,
+      "pets": [],
+      "props": [
+        {
+          "name": "分光水晶",
+          "id": "69d77a673f01ffadfbd41cc4",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/100796_1775729238502_0.png"
+        },
+        {
+          "name": "点亮2027",
+          "id": "",
+          "img": ""
+        }
+      ]
+    },
     {
       "name": "领地试炼·圣冠布鲁斯",
       "start": "2026-12-11",
@@ -84,6 +102,31 @@
       ]
     },
     {
+      "name": "与洛同行·首秀",
+      "start": "2027-01-03",
+      "end": 1798991999,
+      "pets": [],
+      "props": []
+    },
+    {
+      "name": "护主犬大量出没",
+      "start": "2027-01-01",
+      "end": 1799006399,
+      "pets": [
+        {
+          "name": "护主犬",
+          "id": "66f7c0faa2df66f0080adbce",
+          "img": "https://rocomap.cn/petIcon/66f7c0faa2df66f0080adbce_1784171438220.png"
+        },
+        {
+          "name": "音速犬",
+          "id": "6760ce5858dba33b933d700b",
+          "img": "https://rocomap.cn/petIcon/6760ce5858dba33b933d700b_1784171436721.png"
+        }
+      ],
+      "props": []
+    },
+    {
       "name": "星光对决·沃尔克",
       "start": "2026-12-28",
       "end": 1799006400,
@@ -100,6 +143,42 @@
           "img": "https://rocomap.cn/public/announcement-20261104/a8a95935399639d3132f2ff4e58d4b1af2762a8396a7c36a3cd7595bd2a3bee2.png"
         }
       ]
+    },
+    {
+      "name": "星光对决·格里芬",
+      "start": "2027-01-04",
+      "end": 1799611199,
+      "pets": [],
+      "props": [
+        {
+          "name": "灵魂环印",
+          "id": "69d7caf83f01ffadfbd971be",
+          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/100909_1775749878040_0.png"
+        },
+        {
+          "name": "祈愿代币",
+          "id": "6b35d17d234d20a627232a4f",
+          "img": "https://rocomap.cn/public/announcement-20261231/592e3785d5d7e62cf6b0e43bb55ff1c9792cf2380c3f169ba6956b3e6d487550.webp"
+        }
+      ]
+    },
+    {
+      "name": "鹭灯大量出没",
+      "start": "2027-01-08",
+      "end": 1799611199,
+      "pets": [
+        {
+          "name": "鹭灯",
+          "id": "6b2b9287e595ec169ee3ae50",
+          "img": "https://rocomap.cn/public/predownload-s6/20261230/13d5a0d0c209cbc1dda2b7bdbb6a099bfe38e2ec7b7d8aec9061e25a1bbaab4f.webp"
+        },
+        {
+          "name": "光怪鹭",
+          "id": "6b2b9287e595ec169ee3ae51",
+          "img": "https://rocomap.cn/public/predownload-s6/20261230/1b40fd35b02ecfd7883ed3c4704b6852f3b47053db01fe9830f0a0753d350903.webp"
+        }
+      ],
+      "props": []
     },
     {
       "name": "圣龙宝藏赛季冲刺",
