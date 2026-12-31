@@ -1,25 +1,7 @@
 {
   "ok": true,
-  "ts": 1798733832356,
+  "ts": 1798738587323,
   "activities": [
-    {
-      "name": "烟花大会·点亮2027",
-      "start": "2026-12-31",
-      "end": 1798736399,
-      "pets": [],
-      "props": [
-        {
-          "name": "分光水晶",
-          "id": "69d77a673f01ffadfbd41cc4",
-          "img": "https://wegame.shallow.ink/api/v1/resources/rocom/cloudstatic/100796_1775729238502_0.png"
-        },
-        {
-          "name": "点亮2027",
-          "id": "",
-          "img": ""
-        }
-      ]
-    },
     {
       "name": "领地试炼·圣冠布鲁斯",
       "start": "2026-12-11",
