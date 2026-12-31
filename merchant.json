@@ -1,23 +1,23 @@
 {
  "ok": true,
- "fetchedAt": "2026-12-31T09:39:33.065Z",
+ "fetchedAt": "2026-12-31T16:17:12.475Z",
  "source": "onebiji",
- "round": 3,
+ "round": 4,
  "roundLabel": "08:00-12:00",
- "expire": 1798718400000,
+ "expire": 1798761600000,
  "items": [
+  {
+   "name": "炫彩蛋",
+   "price": "160w",
+   "limit": "1",
+   "icon": "https://img.71acg.net/whd~hykb/comm/hd_admin_upload_2982_d3f07a7c316e2b71dc3e5fc1871bd6da.png"
+  },
   {
    "name": "黑晶琉璃",
    "price": "1000",
    "limit": "100",
    "icon": "https://patchwiki.biligame.com/images/rocom/thumb/b/bc/khe20j8lwkt1bg9g4b0gbnsff48g93c.png/100px-100628.png"
-  },
-  {
-   "name": "蓝晶碧玺",
-   "price": "1000",
-   "limit": "100",
-   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/c/c5/k8wzdzechd88qs9bxuvcnyg0pv4tzl4.png/100px-100681.png"
   }
  ],
- "open": true
+ "open": false
 }
