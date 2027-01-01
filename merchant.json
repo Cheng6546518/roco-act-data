@@ -1,10 +1,10 @@
 {
  "ok": true,
- "fetchedAt": "2026-12-31T22:56:02.141Z",
+ "fetchedAt": "2027-01-01T01:20:28.558Z",
  "source": "onebiji",
- "round": 4,
+ "round": 1,
  "roundLabel": "08:00-12:00",
- "expire": 1798761600000,
+ "expire": 1798776000000,
  "items": [
   {
    "name": "炫彩蛋",
@@ -13,11 +13,11 @@
    "icon": "https://img.71acg.net/whd~hykb/comm/hd_admin_upload_2982_d3f07a7c316e2b71dc3e5fc1871bd6da.png"
   },
   {
-   "name": "黑晶琉璃",
-   "price": "1000",
-   "limit": "100",
-   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/b/bc/khe20j8lwkt1bg9g4b0gbnsff48g93c.png/100px-100628.png"
+   "name": "调温球",
+   "price": "3000",
+   "limit": "200",
+   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/0/0d/2fx8i8qxb62s1sj8dn08h9vhsnsim1t.png/100px-Img_tiaowenqiu.png"
   }
  ],
- "open": false
+ "open": true
 }
