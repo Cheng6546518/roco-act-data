@@ -1,22 +1,22 @@
 {
  "ok": true,
- "fetchedAt": "2027-01-01T03:26:34.714Z",
+ "fetchedAt": "2027-01-01T11:36:23.839Z",
  "source": "onebiji",
- "round": 1,
+ "round": 3,
  "roundLabel": "08:00-12:00",
- "expire": 1798776000000,
+ "expire": 1798804800000,
  "items": [
-  {
-   "name": "炫彩蛋",
-   "price": "160w",
-   "limit": "1",
-   "icon": "https://img.71acg.net/whd~hykb/comm/hd_admin_upload_2982_d3f07a7c316e2b71dc3e5fc1871bd6da.png"
-  },
   {
    "name": "调温球",
    "price": "3000",
    "limit": "200",
    "icon": "https://patchwiki.biligame.com/images/rocom/thumb/0/0d/2fx8i8qxb62s1sj8dn08h9vhsnsim1t.png/100px-Img_tiaowenqiu.png"
+  },
+  {
+   "name": "魔力果",
+   "price": "6000",
+   "limit": "20",
+   "icon": "https://patchwiki.biligame.com/images/rocom/thumb/c/c6/5qe6rcdtfxe1gsrvgj3lrn033athx9p.png/100px-100668.png"
   }
  ],
  "open": true
